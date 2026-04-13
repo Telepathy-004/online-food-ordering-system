@@ -7,14 +7,14 @@ pipeline {
 
     environment {
         IMAGE_NAME = "food-app"
-        DOCKERHUB_USER = "YOUR-USERNAME"
+        DOCKERHUB_USER = "Telepathy-004"
     }
 
     stages {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/Telepathy-004/online-food-ordering-system.git'
+                git branch: 'main', url: 'https://github.com/Telepathy-004/online-food-ordering-system.git'
             }
         }
 
