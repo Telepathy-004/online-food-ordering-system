@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: food-app-deployment
+  name: online-food-ordering-system
 spec:
   replicas: 2
   selector:
