@@ -14,7 +14,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/YOUR-USERNAME/online-food-ordering-system.git'
+                git 'https://github.com/Telepathy-004/online-food-ordering-system.git'
             }
         }
 
